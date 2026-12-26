@@ -1,0 +1,54 @@
+# Local diaries, recovery files and archives
+*.bloom
+*.bloom.*
+*.zip
+*.tar
+*.db
+*.sqlite*
+*.bak
+*.backup
+*.log
+diaries/
+backups/
+profile/
+Profile/
+private-data/
+# Credentials and Android signing material
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+keypass
+key.properties
+local.properties
+service-account*.json
+credentials*.json
+# Reproducible dependencies and outputs
+node_modules/
+desktop/assets/
+android/build/
+.gradle/
+dist/
+build/
+*.apk
+*.aab
+*.idsig
+*.exe
+desktop/server
+desktop/desktop
+desktop/daybloom
+playwright-report/
+test-results/
+*.tsbuildinfo
+.venv/
+__pycache__/
+*.pyc
+# Local editor settings
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
